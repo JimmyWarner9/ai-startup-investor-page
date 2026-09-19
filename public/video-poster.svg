@@ -1,0 +1,7 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#F0F0F0"/>
+  <rect x="50" y="50" width="300" height="300" fill="#E0E0E0" rx="8"/>
+  <circle cx="200" cy="200" r="50" fill="none" stroke="#999" stroke-width="3"/>
+  <polygon points="185,175 185,225 225,200" fill="#999"/>
+  <text x="200" y="300" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#999" text-anchor="middle">Video Poster</text>
+</svg>
