@@ -1,49 +1,42 @@
 function ExploreSection() {
   const exploreItems = [
     {
-      title: 'AI Solutions',
-      description: 'Custom AI models for business automation and intelligence.',
-      icon: (
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-          <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/>
-          <path d="M12 16V8"/>
-          <path d="M8 12h8"/>
-        </svg>
-      ),
+      number: '01',
+      title: 'Intelligent automation',
+      description: 'Custom AI workflows that remove repetitive work and turn scattered information into decisions.',
+      tag: 'AI systems',
     },
     {
-      title: 'Data Analytics',
-      description: 'Advanced analytics and predictive modeling for decision making.',
-      icon: (
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-          <path d="M3 3v18h18"/>
-          <path d="M7 16l4-4 4 4 6-6"/>
-        </svg>
-      ),
+      number: '02',
+      title: 'Data products',
+      description: 'Clear analytics and predictive tools that make complex business data easy to understand and act on.',
+      tag: 'Analytics',
     },
     {
-      title: 'ML Consulting',
-      description: 'End-to-end machine learning strategy and implementation.',
-      icon: (
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-          <rect x="2" y="3" width="20" height="14" rx="2"/>
-          <path d="M8 17h8"/>
-          <path d="M12 11v6"/>
-        </svg>
-      ),
+      number: '03',
+      title: 'Product strategy',
+      description: 'Technical direction and hands-on delivery for AI-first ideas, from the first prototype to launch.',
+      tag: 'Strategy',
     },
   ];
 
   return (
-    <section className="explore-section" aria-labelledby="explore-heading">
+    <section className="explore-section" id="work" aria-labelledby="explore-heading">
       <div className="container">
-        <h2 id="explore-heading" className="section-title">Explore</h2>
+        <div className="section-heading">
+          <div>
+            <p className="section-kicker">Selected expertise</p>
+            <h2 id="explore-heading">What I can help build.</h2>
+          </div>
+          <p>Practical, measurable work across the full product lifecycle.</p>
+        </div>
         <div className="explore-grid">
-          {exploreItems.map((item, index) => (
-            <article key={index} className="explore-card">
-              <div className="explore-icon">{item.icon}</div>
+          {exploreItems.map((item) => (
+            <article key={item.number} className="explore-card">
+              <div className="card-top"><span>{item.number}</span><span className="card-arrow" aria-hidden="true">↗</span></div>
               <h3 className="explore-title">{item.title}</h3>
               <p className="explore-description">{item.description}</p>
+              <span className="card-tag">{item.tag}</span>
             </article>
           ))}
         </div>

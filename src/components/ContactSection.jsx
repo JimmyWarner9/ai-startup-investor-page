@@ -3,11 +3,14 @@ import { CONTACT_EMAIL, CALENDLY_URL } from '../constants';
 function ContactSection() {
   return (
     <section className="contact-section" aria-labelledby="contact-heading">
-      <div className="container">
-        <h2 id="contact-heading" className="section-title">Contact</h2>
-        <div className="contact-links">
-          <a href={`mailto:${CONTACT_EMAIL}`} className="contact-link">
-            {CONTACT_EMAIL}
+      <div className="container contact-panel">
+        <div>
+          <p className="section-kicker">Start a conversation</p>
+          <h2 id="contact-heading">Have a project in mind?</h2>
+        </div>
+        <div className="contact-actions">
+          <a href={`mailto:${CONTACT_EMAIL}`} className="button button-light">
+            Send an email <span aria-hidden="true">↗</span>
           </a>
           <a
             href={CALENDLY_URL}

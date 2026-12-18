@@ -2,7 +2,8 @@ import { FOUNDER_NAME } from '../constants';
 
 const navLinks = [
   { label: 'Home', href: '#hero' },
-  { label: 'About', href: '#video-heading' },
+  { label: 'Work', href: '#work' },
+  { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact-heading' },
 ];
 
@@ -10,10 +11,10 @@ function Header() {
   return (
     <header className="site-header" role="banner">
       <div className="container header-inner">
-        <div className="header-brand">
-          <img src="/logo.png" alt="" className="header-logo" width="56" height="56" aria-hidden="true" />
+        <a className="header-brand" href="#hero" aria-label={`${FOUNDER_NAME}, home`}>
+          <span className="header-mark">MH</span>
           <span className="header-name">{FOUNDER_NAME}</span>
-        </div>
+        </a>
         <nav className="header-nav" aria-label="Main navigation">
           <ul className="nav-list">
             {navLinks.map((link) => (

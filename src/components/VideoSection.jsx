@@ -2,17 +2,15 @@ import { VIDEO_POSTER, VIDEO_URL } from '../constants';
 
 function VideoSection() {
   return (
-    <section className="video-section" aria-labelledby="video-heading">
-      <div className="container">
-        <h2 id="video-heading" className="section-title">Introduction</h2>
-        <div className="video-grid">
-          <div className="video-image">
-            <img src="/logo.png" alt="Muhammad Hakimi" width="400" height="400" className="founder-image" />
-          </div>
-          <div className="video-frame">
+    <section className="video-section" id="about" aria-labelledby="video-heading">
+      <div className="container video-layout">
+        <div className="video-copy">
+          <p className="section-kicker">About me</p>
+          <h2 id="video-heading">Turning complex ideas into focused, working products.</h2>
+          <p>I combine applied AI, clean engineering, and thoughtful design to move from ambiguous problem to useful outcome.</p>
+        </div>
+        <div className="video-frame">
             <video
-              width="400"
-              height="400"
               poster={VIDEO_POSTER}
               controls
               preload="metadata"
@@ -21,7 +19,6 @@ function VideoSection() {
             >
               <source src={VIDEO_URL} type="video/mp4" />
             </video>
-          </div>
         </div>
       </div>
     </section>

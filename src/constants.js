@@ -1,5 +1,5 @@
 export const FOUNDER_NAME = "Muhammad Hakimi";
-export const FOUNDER_BIO = "AI researcher turned founder. Building the future of intelligent automation.";
+export const FOUNDER_BIO = "AI researcher and builder creating practical systems that help businesses work smarter.";
 export const DECK_URL = "https://www.linkedin.com/in/muhammad-hakimi-b7a906297/";
 export const CONTACT_EMAIL = "founder@example.com";
 export const CALENDLY_URL = "https://calendly.com/your-link";
