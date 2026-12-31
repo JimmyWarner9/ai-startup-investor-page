@@ -58,7 +58,23 @@ img, video {
   margin: 0 auto;
 }
 
-section {
+.skip-to-main {
+  position: fixed;
+  z-index: 30;
+  top: 8px;
+  left: 12px;
+  transform: translateY(-160%);
+  padding: 12px 16px;
+  background: var(--forest);
+  color: var(--white);
+  border-radius: 6px;
+}
+
+.skip-to-main:focus {
+  transform: none;
+}
+
+section, #main-content, #contact-heading {
   scroll-margin-top: 88px;
 }
 
