@@ -10,8 +10,9 @@ import './App.css';
 function App() {
   return (
     <>
+      <a className="skip-to-main" href="#main-content">Skip to main content</a>
       <Header />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <Hero />
         <VideoSection />
         <ExploreSection />
