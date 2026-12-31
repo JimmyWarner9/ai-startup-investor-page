@@ -1,4 +1,4 @@
-import { CONTACT_EMAIL, CALENDLY_URL } from '../constants';
+import { LINKEDIN_URL, GITHUB_URL } from '../constants';
 
 function ContactSection() {
   return (
@@ -9,17 +9,17 @@ function ContactSection() {
           <h2 id="contact-heading">Have a project in mind?</h2>
         </div>
         <div className="contact-actions">
-          <a href={`mailto:${CONTACT_EMAIL}`} className="button button-light">
-            Send an email <span aria-hidden="true">↗</span>
+          <a href={LINKEDIN_URL} className="button button-light">
+            Connect on LinkedIn <span aria-hidden="true">↗</span>
           </a>
           <a
-            href={CALENDLY_URL}
+            href={GITHUB_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="contact-link contact-link--cta"
-            aria-label="Schedule a meeting on Calendly (opens in new tab)"
+            aria-label="Browse projects on GitHub (opens in new tab)"
           >
-            Schedule a Meeting
+            Browse GitHub
           </a>
         </div>
       </div>
